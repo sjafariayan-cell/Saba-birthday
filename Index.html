@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100d18">
+<title>برای صبا ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Vazirmatn, sans-serif;
+  color: #fff;
+  background:
+    radial-gradient(ellipse at top, #43213e 0%, transparent 55%),
+    linear-gradient(145deg,#100d18,#211426,#100d18);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  width: min(90%, 460px);
+  margin: auto;
+  padding: 65px 0 45px;
+}
+
+.small {
+  color: #e5a7c9;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-size: 38px;
+  margin: 15px 0;
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #c9b8c8;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.gift {
+  margin: 55px auto 25px;
+  width: 180px;
+  height: 180px;
+  border: 1px solid #a95d8a;
+  border-radius: 35px;
+  background: linear-gradient(145deg,#6b315c,#351d3e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 90px;
+  cursor: pointer;
+  box-shadow: 0 0 60px #b44c8b35;
+  transition: .3s;
+  animation: float 3s infinite ease-in-out;
+}
+
+.gift:active { transform: scale(.93); }
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+.hint {
+  font-size: 13px;
+  color: #d5a9c9;
+}
+
+.photo-section {
+  display: none;
+  margin-top: 35px;
+  animation: appear 1s ease;
+}
+
+.photo-section.show { display: block; }
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.photo {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 1px solid #a95d8a;
+  box-shadow: 0 15px 50px #0008;
+}
+
+.message {
+  margin-top: 25px;
+  padding: 20px;
+  background: #ffffff0a;
+  border: 1px solid #ffffff18;
+  border-radius: 20px;
+  line-height: 2.2;
+  color: #f2dce9;
+  font-size: 14px;
+}
+
+.divider {
+  margin: 55px 0 35px;
+  height: 1px;
+  background: linear-gradient(90deg,transparent,#b66b9b,transparent);
+}
+
+.count-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.count-subtitle {
+  color: #bbaabb;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.timer {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 9px;
+  direction: ltr;
+}
+
+.time-box {
+  background: #ffffff0b;
+  border: 1px solid #ffffff18;
+  border-radius: 15px;
+  padding: 15px 3px;
+}
+
+.time-box strong {
+  display: block;
+  color: #f0a6ce;
+  font-size: 25px;
+}
+
+.time-box span {
+  font-size: 10px;
+  color: #c6b3c5;
+}
+
+footer {
+  margin-top: 60px;
+  color: #927d91;
+  font-size: 11px;
+}
+
+.heart {
+  color: #ee8fbd;
+}
+
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+  <div class="small">A LITTLE SURPRISE FOR YOU</div>
+
+  <h1>صبا جان ❤️</h1>
+
+  <p class="subtitle">
+    یه هدیه کوچولو دارم برات...<br>
+    ولی برای دیدنش باید بازش کنی.
+  </p>
+
+  <div class="gift" id="gift" onclick="openGift()">
+    🎁
+  </div>
+
+  <div class="hint" id="hint">
+    برای باز کردن هدیه لمس کن
+  </div>
+
+  <section class="photo-section" id="photoSection">
+
+    <h2>تولدت مبارک صبا! ❤️</h2>
+
+    <img class="photo"
+         src="saba.jpg"
+         alt="عکس صبا"
+         onerror="this.style.display='none'">
+
+    <div class="message">
+      امیدوارم تمام روزهای پیش روت پر از اتفاق‌های قشنگ،
+      لبخندهای واقعی و لحظه‌هایی باشه که همیشه
+      با خوشحالی به یادشون بیفتی.
+
+      <br>
+      <span class="heart">تولدت مبارک ✨</span>
+    </div>
+
+  </section>
+
+  <div class="divider"></div>
+
+  <h2 class="count-title">تا تولد بعدی صبا</h2>
+
+  <p class="count-subtitle">
+    بعضی روزها ارزش شمردن دارن...
+  </p>
+
+  <div class="timer">
+
+    <div class="time-box">
+      <strong id="days">00</strong>
+      <span>روز</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="hours">00</strong>
+      <span>ساعت</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="minutes">00</strong>
+      <span>دقیقه</span>
+    </div>
+
+    <div class="time-box">
+      <strong id="seconds">00</strong>
+      <span>ثانیه</span>
+    </div>
+
+  </div>
+
+  <footer>
+    Made with <span class="heart">♥</span> for Saba
+  </footer>
+
+</main>
+
+<audio id="music" src="song.mp3" loop></audio>
+
+<script>
+
+let opened = false;
+
+function openGift() {
+
+  if (opened) return;
+
+  opened = true;
+
+  document.getElementById("gift").innerHTML = "💝";
+
+  document.getElementById("hint").innerText =
+    "امیدوارم دوستش داشته باشی ❤️";
+
+  document.getElementById("photoSection")
+    .classList.add("show");
+
+  const music = document.getElementById("music");
+
+  music.play().catch(() => {
+    document.getElementById("hint").innerText =
+      "برای پخش آهنگ دوباره روی هدیه بزن";
+    opened = false;
+  });
+
+}
+
+function updateCountdown() {
+
+  const now = new Date();
+
+  let target = new Date(
+    now.getFullYear(), 11, 31, 0, 0, 0
+  );
+
+  if (now >= target) {
+    target = new Date(
+      now.getFullYear() + 1, 11, 31, 0, 0, 0
+    );
+  }
+
+  const diff = target - now;
+
+  const days = Math.floor(diff / 86400000);
+  const hours = Math.floor(diff / 3600000) % 24;
+  const minutes = Math.floor(diff / 60000) % 60;
+  const seconds = Math.floor(diff / 1000) % 60;
+
+  document.getElementById("days").innerText = days;
+  document.getElementById("hours").innerText = hours;
+  document.getElementById("minutes").innerText = minutes;
+  document.getElementById("seconds").innerText = seconds;
+
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+</script>
+
+</body>
+</html>
